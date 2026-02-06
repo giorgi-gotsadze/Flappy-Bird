@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flappy Bird</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div id="start-screen" class="card">
+      <div class="logo">
+        <span class="bird-icon">🐦</span>
+        <h1 class="title">Flappy Bird</h1>
+      </div>
+      
+      <div class="input-group">
+        <input type="text" id="firstName" placeholder="First Name" class="styled-input">
+        <input type="text" id="lastName" placeholder="Last Name" class="styled-input">
+      </div>
+      
+      <button id="start-btn" class="start-btn">
+        <span>Start Game</span>
+        <div class="btn-shine"></div>
+      </button>
+
+      <div class="leaderboard-section">
+        <h2>🏆 Leaderboard</h2>
+        <ol id="leaderboard" class="leaderboard-list"></ol>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+    <div id="score-display" class="score-hud"></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
